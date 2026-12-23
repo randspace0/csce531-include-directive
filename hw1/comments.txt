@@ -2,7 +2,7 @@ Comments for self-test -------- Mon Mar 2, 2020 at 11:46:55 EST
 Checking for automatically generated (illegal) files ... none (OK)
 Building the executable with "make -B" ... succeeded
 
-Testing babycpp with test files in /home/andraantariksa/Projects/csce531/hw1/test:
+Testing babycpp with test files in /home/randspace0/Projects/csce531/hw1/test:
 
 Running babycpp on test1.c; output sent to test1.i ... finished normally
   Standard error output:
@@ -10,7 +10,7 @@ Running babycpp on test1.c; output sent to test1.i ... finished normally
     Warning: redefinition of CIRCLE6 to SOME_STR at line 5
   ^^^^^
   test1.i exists; comparing with sol'n file with "diff":
-    diff test1.i /home/andraantariksa/Projects/csce531/hw1/test/test1.i
+    diff test1.i /home/randspace0/Projects/csce531/hw1/test/test1.i
   [output files match -- OK]
 Running babycpp on test2.c; output sent to test2.i ... finished normally
   Standard error output:
@@ -18,7 +18,7 @@ Running babycpp on test2.c; output sent to test2.i ... finished normally
     
   ^^^^^
   test2.i exists; comparing with sol'n file with "diff":
-    diff test2.i /home/andraantariksa/Projects/csce531/hw1/test/test2.i
+    diff test2.i /home/randspace0/Projects/csce531/hw1/test/test2.i
   [output files match -- OK]
 Running babycpp on test3.c; output sent to test3.i ... finished normally
   Standard error output:
@@ -26,7 +26,7 @@ Running babycpp on test3.c; output sent to test3.i ... finished normally
     
   ^^^^^
   test3.i exists; comparing with sol'n file with "diff":
-    diff test3.i /home/andraantariksa/Projects/csce531/hw1/test/test3.i
+    diff test3.i /home/randspace0/Projects/csce531/hw1/test/test3.i
   [output files match -- OK]
 Running babycpp on test4.c; output sent to test4.i ... finished normally
   Standard error output:
@@ -34,7 +34,7 @@ Running babycpp on test4.c; output sent to test4.i ... finished normally
     Warning: redefinition of FORK1 to RIGHT6 at line 7
   ^^^^^
   test4.i exists; comparing with sol'n file with "diff":
-    diff test4.i /home/andraantariksa/Projects/csce531/hw1/test/test4.i
+    diff test4.i /home/randspace0/Projects/csce531/hw1/test/test4.i
   [output files match -- OK]
 Running babycpp on test5.c; output sent to test5.i ... finished normally
   Standard error output:
@@ -42,7 +42,7 @@ Running babycpp on test5.c; output sent to test5.i ... finished normally
     
   ^^^^^
   test5.i exists; comparing with sol'n file with "diff":
-    diff test5.i /home/andraantariksa/Projects/csce531/hw1/test/test5.i
+    diff test5.i /home/randspace0/Projects/csce531/hw1/test/test5.i
   [output files match -- OK]
 Running babycpp on test6.c; output sent to test6.i ... finished normally
   Standard error output:
@@ -55,7 +55,7 @@ Running babycpp on test6.c; output sent to test6.i ... finished normally
     Warning: redefinition of G to F at line 26
   ^^^^^
   test6.i exists; comparing with sol'n file with "diff":
-    diff test6.i /home/andraantariksa/Projects/csce531/hw1/test/test6.i
+    diff test6.i /home/randspace0/Projects/csce531/hw1/test/test6.i
   [output files match -- OK]
 Running babycpp on test7.c; output sent to test7.i ... finished normally
   Standard error output:
@@ -63,7 +63,7 @@ Running babycpp on test7.c; output sent to test7.i ... finished normally
     Warning: redefinition of ID1 to "ID2" at line 11
   ^^^^^
   test7.i exists; comparing with sol'n file with "diff":
-    diff test7.i /home/andraantariksa/Projects/csce531/hw1/test/test7.i
+    diff test7.i /home/randspace0/Projects/csce531/hw1/test/test7.i
   [output files match -- OK]
 Running babycpp on test8.c; output sent to test8.i ... finished normally
   Standard error output:
@@ -71,7 +71,7 @@ Running babycpp on test8.c; output sent to test8.i ... finished normally
     
   ^^^^^
   test8.i exists; comparing with sol'n file with "diff":
-    diff test8.i /home/andraantariksa/Projects/csce531/hw1/test/test8.i
+    diff test8.i /home/randspace0/Projects/csce531/hw1/test/test8.i
   [output files match -- OK]
 Running babycpp on test9.c; output sent to test9.i ... finished normally
   Standard error output:
@@ -9078,7 +9078,7 @@ Running babycpp on test9.c; output sent to test9.i ... finished normally
     Warning: redefinition of x690 to x894 at line 501
   ^^^^^
   test9.i exists; comparing with sol'n file with "diff":
-    diff test9.i /home/andraantariksa/Projects/csce531/hw1/test/test9.i
+    diff test9.i /home/randspace0/Projects/csce531/hw1/test/test9.i
   OUTPUT FILES DIFFER (-5%):
   vvvvv
     81c81
